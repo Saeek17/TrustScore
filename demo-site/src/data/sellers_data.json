@@ -1,0 +1,59 @@
+[
+  {
+    "seller_id": "0570350b23eda5444f8d1d9544932058",
+    "metrics": {
+      "dispatch_rate": 45.5,
+      "return_rate": 7.5,
+      "response_time": 1.2,
+      "review_authenticity": 27.3,
+      "recent_trend": 100.0
+    },
+    "reviews": [
+      "otimo processo de entrega. super recomendo",
+      "otimo processo de entrega. super recomendo",
+      "otimo processo de entrega. super recomendo",
+      "otimo processo de entrega. super recomendo",
+      "otimo processo de entrega. super recomendo"
+    ],
+    "total_orders": 11,
+    "profile_name": "Elite Merchant (Top Performer)"
+  },
+  {
+    "seller_id": "4342d4b2ba6b161468c63a7e7cfce593",
+    "metrics": {
+      "dispatch_rate": 0.0,
+      "return_rate": 25.0,
+      "response_time": 1.2,
+      "review_authenticity": 80.0,
+      "recent_trend": 25.3
+    },
+    "reviews": [
+      "COM O PÉSSIMO SERVIÇO DE ENTREGA NAS COMPRAS ATRAVÉS DA INTERNET, VOU CANCELAR TODAS AS COMPRAS. NÃO ESTOU SATISFEITO COM O ATENDIMENTO NA ENTREGA DOS PRODUTOS COMPRADOS. PEÇO PROVIDÊNCIAS.",
+      "O relógio foi entregue sem nota fiscal nem manual",
+      "Quase nos dias de chegar o produto, avisar que não tinha no estoque. Se avisasse antes, teria olhado em outra loja.",
+      "comprei ,atrasaram a data da entrega e depois que entrei em contato me disseram que não tinha o produto e cancelaram o pedido,agora estou atras para me ressarcirem o valor,resumindo,péssimo vendedor!!",
+      "Atendimento horrível, fiquei esperando o produto por mais de um mês, não recomendo pra ninguém "
+    ],
+    "total_orders": 20,
+    "profile_name": "Unreliable Seller (High Risk)"
+  },
+  {
+    "seller_id": "6560211a19b47992c3666cc44a7e94c0",
+    "metrics": {
+      "dispatch_rate": 39.4,
+      "return_rate": 13.1,
+      "response_time": 1.2,
+      "review_authenticity": 41.1,
+      "recent_trend": 78.2
+    },
+    "reviews": [
+      "Produto solto dentro de uma caixa de papelão sem nenhum tipo de enchimento amortecedor ou protetor. Felizmente não sofreu danos, mas deixou a desejar no aspecto embalagem.",
+      "Recebi o produto com duas semanas de antecedência. ",
+      "confiavel",
+      "A carteira é linda, porém é muito grande e for a do padrão das carteiras tradicionais.",
+      "Sou cliente a muito tempo das lojas lannister.\r\nadoro sempre fui muito bem atendida nos prazos e produtos."
+    ],
+    "total_orders": 2039,
+    "profile_name": "High Volume Distributor"
+  }
+]

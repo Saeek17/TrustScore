@@ -1,0 +1,9 @@
+demo-site/node_modules
+demo-site/dist
+cleaned_dataset.csv
+extracted_text.txt
+TrustScore.docx
+*.pyc
+__pycache__/
+.env
+.DS_Store
