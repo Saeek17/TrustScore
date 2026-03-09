@@ -1,3 +1,4 @@
+import { predictReview } from "../api";
 import React, { useState } from 'react';
 import { useTrust } from '../context/TrustContext';
 import { User, Star, Send, ShieldCheck } from 'lucide-react';
@@ -7,13 +8,27 @@ const Reviews = () => {
   const { reviewTexts, addReview } = useTrust();
   const [newReview, setNewReview] = useState('');
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (newReview.trim()) {
-      addReview(newReview);
+  const handleSubmit = async (e) => {
+      e.preventDefault();
+
+      if (!newReview.trim()) return;
+
+      try {
+        const result = await predictReview(newReview);
+
+        console.log("AI result:", result);
+
+        addReview(newReview, result.label !== "genuine");
+
+      } catch (error) {
+        console.error("API error:", error);
+
+        // fallback if API fails
+        addReview(newReview);
+      }
+
       setNewReview('');
-    }
-  };
+    };
 
   return (
     <section style={{ padding: '4rem 0', borderTop: '1px solid var(--glass-border)' }}>

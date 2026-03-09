@@ -114,15 +114,15 @@ export const TrustProvider = ({ children }) => {
     addNotification("Item returned. Seller's Return Rate increased.", "warning");
   };
 
-  const addReview = (text) => {
+  const addReview = (text, isFake) => {
     // Check for fake reviews by comparing against existing review texts
-    const isFake = activeReviews.some(r => r.text === text);
+    
     const newReview = {
-      id: Date.now(),
-      text,
-      type: isFake ? 'suspicious' : 'verified',
-      timestamp: 'Just now'
-    };
+    id: Date.now(),
+    text,
+    type: isFake ? 'suspicious' : 'verified',
+    timestamp: 'Just now'
+  };
 
     setActiveReviews(prev => [newReview, ...prev]);
 
